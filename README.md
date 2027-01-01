@@ -31,7 +31,7 @@ Depois da luta os dois voltam para a sala e podem começar outra. As salas do jo
 
 Em outra versão os plugins não devem funcionar.
 
-Os arquivos prontos estão na [release](https://github.com/TotodileZzZ/BLEACH-Online/releases), em dois zips: PC e consoles.
+Os arquivos prontos estão na [release](https://github.com/TotodileZzZ/BLEACH-Online/releases), em três zips: PC, PS4 e PS5. Baixe só o do seu aparelho.
 
 ## 1. Servidor (Windows ou Linux)
 Python 3.10 ou mais novo, sem instalar pacotes.
