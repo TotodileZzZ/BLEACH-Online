@@ -1,0 +1,14 @@
+[Unit]
+Description=BLEACH Rebirth of Souls (servidor proprio)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=%h/bleach-online
+ExecStart=/usr/bin/python3 -X utf8 -u %h/bleach-online/servidor/servidor_bleach.py 30900 30901 dados/contas.db
+Restart=always
+RestartSec=5
+UMask=0077
+
+[Install]
+WantedBy=default.target

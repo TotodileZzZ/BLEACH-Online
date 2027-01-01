@@ -1,0 +1,23 @@
+# contas e chave: cada servidor tem as suas
+servidor/chave.txt
+dados/
+servidor/dados/
+servidor/logs/
+# pacotes gravados
+*.bin
+capturas/
+# o que e compilado sai na release
+build/
+out/
+*.o
+*.oelf
+*.prx
+*.asi
+*.exe
+*.lib
+*.dll
+__pycache__/
+*.pyc
+*.log
+*.db
+*.pem
